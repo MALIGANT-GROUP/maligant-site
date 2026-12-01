@@ -852,6 +852,11 @@ window.MG_VIDEO_CONFIG = {
    "file": "op-superstar-mawhoo.mp4",
    "streamId": "",
    "local": true
+  },
+  "dj-kelvinmomo-liv4eva": {
+   "file": "dj-kelvinmomo-liv4eva.mp4",
+   "streamId": "",
+   "local": true
   }
  }
 };

@@ -2379,6 +2379,20 @@
    "preview": "bts/op-superstar-mawhoo-loop.mp4",
    "local": true,
    "streamId": ""
+  },
+  "dj-kelvinmomo-liv4eva": {
+   "project": "Kelvin Momo",
+   "title": "Kelvin Momo: LIV 4Eva",
+   "detail": "LIV Sandton - 4th birthday celebration, 7 November",
+   "sections": [
+    "DJ screens"
+   ],
+   "onSite": true,
+   "file": "dj-kelvinmomo-liv4eva.mp4",
+   "poster": "bts/dj-kelvinmomo-liv4eva.jpg",
+   "preview": "bts/dj-kelvinmomo-liv4eva-loop.mp4",
+   "local": true,
+   "streamId": ""
   }
  }
 }
