@@ -2281,6 +2281,62 @@
    "preview": "bts/op-atw-loop.mp4",
    "local": true,
    "streamId": ""
+  },
+  "op-golden-voyage": {
+   "project": "LIV on Bree",
+   "title": "Golden Voyage",
+   "detail": "DJ screen opener - LIV on Bree, DBN Gogo",
+   "sections": [
+    "Openers"
+   ],
+   "onSite": true,
+   "file": "op-golden-voyage.mp4",
+   "poster": "bts/op-golden-voyage.jpg",
+   "preview": "bts/op-golden-voyage-loop.mp4",
+   "local": true,
+   "streamId": ""
+  },
+  "op-liv-in-color": {
+   "project": "LIV on Bree",
+   "title": "LIV in Color",
+   "detail": "Opener - LIV on Bree 2nd birthday, Sino Msolo",
+   "sections": [
+    "Openers"
+   ],
+   "onSite": true,
+   "file": "op-liv-in-color.mp4",
+   "poster": "bts/op-liv-in-color.jpg",
+   "preview": "bts/op-liv-in-color-loop.mp4",
+   "local": true,
+   "streamId": ""
+  },
+  "op-sovereign-stokie": {
+   "project": "LIV on Bree",
+   "title": "Sovereign Saturdays",
+   "detail": "DJ screen opener - LIV on Bree, DJ Stokie",
+   "sections": [
+    "Openers"
+   ],
+   "onSite": true,
+   "file": "op-sovereign-stokie.mp4",
+   "poster": "bts/op-sovereign-stokie.jpg",
+   "preview": "bts/op-sovereign-stokie-loop.mp4",
+   "local": true,
+   "streamId": ""
+  },
+  "op-eleg-dlala": {
+   "project": "LIV on Bree",
+   "title": "Elegantly Sophisticated",
+   "detail": "DJ screen opener - LIV on Bree, Dlala Thukzin",
+   "sections": [
+    "Openers"
+   ],
+   "onSite": true,
+   "file": "op-eleg-dlala.mp4",
+   "poster": "bts/op-eleg-dlala.jpg",
+   "preview": "bts/op-eleg-dlala-loop.mp4",
+   "local": true,
+   "streamId": ""
   }
  }
 }

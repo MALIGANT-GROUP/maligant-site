@@ -817,6 +817,26 @@ window.MG_VIDEO_CONFIG = {
    "file": "op-atw.mp4",
    "streamId": "",
    "local": true
+  },
+  "op-golden-voyage": {
+   "file": "op-golden-voyage.mp4",
+   "streamId": "",
+   "local": true
+  },
+  "op-liv-in-color": {
+   "file": "op-liv-in-color.mp4",
+   "streamId": "",
+   "local": true
+  },
+  "op-sovereign-stokie": {
+   "file": "op-sovereign-stokie.mp4",
+   "streamId": "",
+   "local": true
+  },
+  "op-eleg-dlala": {
+   "file": "op-eleg-dlala.mp4",
+   "streamId": "",
+   "local": true
   }
  }
 };
