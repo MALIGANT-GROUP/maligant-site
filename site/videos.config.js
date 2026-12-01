@@ -837,6 +837,11 @@ window.MG_VIDEO_CONFIG = {
    "file": "op-eleg-dlala.mp4",
    "streamId": "",
    "local": true
+  },
+  "op-how-we-liv": {
+   "file": "op-how-we-liv.mp4",
+   "streamId": "",
+   "local": true
   }
  }
 };

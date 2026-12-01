@@ -2337,6 +2337,20 @@
    "preview": "bts/op-eleg-dlala-loop.mp4",
    "local": true,
    "streamId": ""
+  },
+  "op-how-we-liv": {
+   "project": "How We LIV Podcast",
+   "title": "How We LIV",
+   "detail": "Podcast opener - How We LIV Podcast",
+   "sections": [
+    "Openers"
+   ],
+   "onSite": true,
+   "file": "op-how-we-liv.mp4",
+   "poster": "bts/op-how-we-liv.jpg",
+   "preview": "bts/op-how-we-liv-loop.mp4",
+   "local": true,
+   "streamId": ""
   }
  }
 }
