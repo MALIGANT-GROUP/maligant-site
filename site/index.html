@@ -1777,6 +1777,8 @@ const TOP20 = ["jazziq-and-friends","sex-and-stuff","against-the-wall","rings-an
 
 /* Graphics: before = older work, now = current. Placeholder art until real files arrive. */
 const GRAPHICS = [
+  {rail:true, title:"Superstar Saturdays: 28 November", client:"LIV Sandton", brand:"liv-sandton", format:"Saturday line-up flyer · Hennessy · 9:16", img:"gfx-superstar-main-nov28"},
+  {rail:true, title:"Superstar Saturdays: Dlala Thukzin", client:"LIV Sandton", brand:"liv-sandton", format:"Saturday flyer · Hennessy · 9:16", img:"gfx-superstar-dlala"},
   {rail:true, title:"Fr3qncy Fridays: Sam Deep", client:"LIV Sandton", brand:"liv-sandton", format:"Friday flyer · Martell & G.H. Mumm · 9:16", img:"gfx-fr3qncy-sam-deep"},
   {rail:true, title:"LIV Sandton Weekender", client:"LIV Sandton", brand:"liv-sandton", format:"Weekend line-up · 9:16", img:"gfx-liv-weekender"},
   {rail:true, title:"LIV 4Ever: 4th Birthday", client:"LIV Sandton", brand:"liv-sandton", format:"Saturday flyer · Moët & Hennessy · 9:16", img:"gfx-liv-4ever"},
@@ -1840,7 +1842,7 @@ const brandOf = id => BRANDS.find(b=>b.id===id);
 const $ = s => document.querySelector(s);
 const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const ytOf = s => s.yt || "https://www.youtube.com/results?search_query=" + encodeURIComponent(s.title);
-const SMALL_THUMBS = ["gfx-fr3qncy-sam-deep", "gfx-liv-weekender", "gfx-liv-4ever", "gfx-fr3qncy-oscar-mbo", "gfx-high-society-morda", "gfx-games-night", "ten-things", "rings-and-bearings", "love-clinic", "rated-r-dawn", "sex-and-stuff", "bigg-nandz-beats", "tresemme", "liquid-fate", "never-have-i-ever", "trashed", "true-caller", "city-girls", "podcast-and-chill", "against-the-wall", "gfx-cocktail-bottle-edit", "gfx-cocktail-corner", "gfx-cocktail-skyy", "gfx-curated-dlala", "gfx-curated-kyotic", "gfx-curated-sundays", "gfx-curated-thela", "gfx-fr3qncy-ko", "gfx-high-society-maglera", "gfx-high-society", "gfx-out-of-office", "gfx-soul-wednesdays", "gfx-sovereign-champagne", "gfx-sovereign-maphorisa", "gfx-sovereign-samdeep", "gfx-sunday-kos", "gfx-sunday-saga-maphorisa", "gfx-sunday-saga", "gfx-superstar-amaroto", "gfx-superstar-jaivane", "gfx-superstar-saturdays", "gfx-supper-club", "gfx-vibes-jazziq", "jazziq-s2", "legacy-collective", "living-with-bigg-nandz", "podcarst-ride", "the-assembly"];
+const SMALL_THUMBS = ["gfx-superstar-main-nov28", "gfx-superstar-dlala", "gfx-fr3qncy-sam-deep", "gfx-liv-weekender", "gfx-liv-4ever", "gfx-fr3qncy-oscar-mbo", "gfx-high-society-morda", "gfx-games-night", "ten-things", "rings-and-bearings", "love-clinic", "rated-r-dawn", "sex-and-stuff", "bigg-nandz-beats", "tresemme", "liquid-fate", "never-have-i-ever", "trashed", "true-caller", "city-girls", "podcast-and-chill", "against-the-wall", "gfx-cocktail-bottle-edit", "gfx-cocktail-corner", "gfx-cocktail-skyy", "gfx-curated-dlala", "gfx-curated-kyotic", "gfx-curated-sundays", "gfx-curated-thela", "gfx-fr3qncy-ko", "gfx-high-society-maglera", "gfx-high-society", "gfx-out-of-office", "gfx-soul-wednesdays", "gfx-sovereign-champagne", "gfx-sovereign-maphorisa", "gfx-sovereign-samdeep", "gfx-sunday-kos", "gfx-sunday-saga-maphorisa", "gfx-sunday-saga", "gfx-superstar-amaroto", "gfx-superstar-jaivane", "gfx-superstar-saturdays", "gfx-supper-club", "gfx-vibes-jazziq", "jazziq-s2", "legacy-collective", "living-with-bigg-nandz", "podcarst-ride", "the-assembly"];
 const imgOf = s => s.img ? `thumbs/md/${s.img}.jpg` : null;
 /* row cards load a light 560px copy (thumbs/sm/); sharp screens still get the full poster */
 const SM = new Set(SMALL_THUMBS);
@@ -2004,6 +2006,8 @@ const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
    {img:"file-name-in-thumbs", client:"Venue"}  → a flyer image,  or  {vid:"video-id", client:"Venue"} → an animated flyer.
    While the list is empty the row stays hidden. ---------- */
 const THIS_WEEK = [
+  {img:"gfx-superstar-main-nov28", client:"LIV Sandton"},
+  {img:"gfx-superstar-dlala", client:"LIV Sandton"},
   {img:"gfx-fr3qncy-sam-deep", client:"LIV Sandton"},
   {img:"gfx-liv-weekender", client:"LIV Sandton"},
   {img:"gfx-fr3qncy-oscar-mbo", client:"LIV Sandton"},
