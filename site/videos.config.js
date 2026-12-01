@@ -842,6 +842,16 @@ window.MG_VIDEO_CONFIG = {
    "file": "op-how-we-liv.mp4",
    "streamId": "",
    "local": true
+  },
+  "op-shishiliza": {
+   "file": "op-shishiliza.mp4",
+   "streamId": "",
+   "local": true
+  },
+  "op-superstar-mawhoo": {
+   "file": "op-superstar-mawhoo.mp4",
+   "streamId": "",
+   "local": true
   }
  }
 };

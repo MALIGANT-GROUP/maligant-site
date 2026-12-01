@@ -2351,6 +2351,34 @@
    "preview": "bts/op-how-we-liv-loop.mp4",
    "local": true,
    "streamId": ""
+  },
+  "op-shishiliza": {
+   "project": "LIV Sandton",
+   "title": "High Society: Shishiliza",
+   "detail": "Welcome screen opener - LIV Sandton, High Society",
+   "sections": [
+    "Openers"
+   ],
+   "onSite": true,
+   "file": "op-shishiliza.mp4",
+   "poster": "bts/op-shishiliza.jpg",
+   "preview": "bts/op-shishiliza-loop.mp4",
+   "local": true,
+   "streamId": ""
+  },
+  "op-superstar-mawhoo": {
+   "project": "LIV Sandton",
+   "title": "Superstar Saturdays: MaWhoo",
+   "detail": "DJ screen opener - LIV Sandton, Superstar Saturdays hosted by MaWhoo",
+   "sections": [
+    "Openers"
+   ],
+   "onSite": true,
+   "file": "op-superstar-mawhoo.mp4",
+   "poster": "bts/op-superstar-mawhoo.jpg",
+   "preview": "bts/op-superstar-mawhoo-loop.mp4",
+   "local": true,
+   "streamId": ""
   }
  }
 }
