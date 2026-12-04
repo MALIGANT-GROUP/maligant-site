@@ -2393,6 +2393,20 @@
    "preview": "bts/dj-kelvinmomo-liv4eva-loop.mp4",
    "local": true,
    "streamId": ""
+  },
+  "op-mber-dbngogo": {
+   "project": "M-BER by LIV",
+   "title": "Welcome to M-BERSSY",
+   "detail": "Welcome screen opener - M-BER by LIV, Ambassador DBN Gogo, 4 December",
+   "sections": [
+    "Openers"
+   ],
+   "onSite": true,
+   "file": "op-mber-dbngogo.mp4",
+   "poster": "bts/op-mber-dbngogo.jpg",
+   "preview": "bts/op-mber-dbngogo-loop.mp4",
+   "local": true,
+   "streamId": ""
   }
  }
 }
