@@ -2407,6 +2407,62 @@
    "preview": "bts/op-mber-dbngogo-loop.mp4",
    "local": true,
    "streamId": ""
+  },
+  "op-supper-club-kabza": {
+   "project": "LIV on Bree",
+   "title": "Supper Club: Kabza De Small",
+   "detail": "DJ screen opener - LIV on Bree, Supper Club, sounds by Kabza De Small",
+   "sections": [
+    "Openers"
+   ],
+   "onSite": true,
+   "file": "op-supper-club-kabza.mp4",
+   "poster": "bts/op-supper-club-kabza.jpg",
+   "preview": "bts/op-supper-club-kabza-loop.mp4",
+   "local": true,
+   "streamId": ""
+  },
+  "op-mber-first-bite": {
+   "project": "M-BER by LIV",
+   "title": "First Bite",
+   "detail": "Promo screen - M-BER by LIV, 3 for 2 on small plates every Wednesday",
+   "sections": [
+    "Openers"
+   ],
+   "onSite": true,
+   "file": "op-mber-first-bite.mp4",
+   "poster": "bts/op-mber-first-bite.jpg",
+   "preview": "bts/op-mber-first-bite-loop.mp4",
+   "local": true,
+   "streamId": ""
+  },
+  "op-mber-secret-society": {
+   "project": "M-BER by LIV",
+   "title": "Secret Society",
+   "detail": "Welcome screen opener - M-BER by LIV, Secret Society, Thursday 3 December",
+   "sections": [
+    "Openers"
+   ],
+   "onSite": true,
+   "file": "op-mber-secret-society.mp4",
+   "poster": "bts/op-mber-secret-society.jpg",
+   "preview": "bts/op-mber-secret-society-loop.mp4",
+   "local": true,
+   "streamId": ""
+  },
+  "op-mber-classics-twist": {
+   "project": "M-BER by LIV",
+   "title": "The Classics with a Twist",
+   "detail": "Promo screen - M-BER by LIV, 2 for 1 classic cocktails",
+   "sections": [
+    "Openers"
+   ],
+   "onSite": true,
+   "file": "op-mber-classics-twist.mp4",
+   "poster": "bts/op-mber-classics-twist.jpg",
+   "preview": "bts/op-mber-classics-twist-loop.mp4",
+   "local": true,
+   "streamId": ""
   }
  }
 }

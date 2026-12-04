@@ -862,6 +862,26 @@ window.MG_VIDEO_CONFIG = {
    "file": "op-mber-dbngogo.mp4",
    "streamId": "",
    "local": true
+  },
+  "op-supper-club-kabza": {
+   "file": "op-supper-club-kabza.mp4",
+   "streamId": "",
+   "local": true
+  },
+  "op-mber-first-bite": {
+   "file": "op-mber-first-bite.mp4",
+   "streamId": "",
+   "local": true
+  },
+  "op-mber-secret-society": {
+   "file": "op-mber-secret-society.mp4",
+   "streamId": "",
+   "local": true
+  },
+  "op-mber-classics-twist": {
+   "file": "op-mber-classics-twist.mp4",
+   "streamId": "",
+   "local": true
   }
  }
 };
