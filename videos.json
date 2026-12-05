@@ -2463,6 +2463,20 @@
    "preview": "bts/op-mber-classics-twist-loop.mp4",
    "local": true,
    "streamId": ""
+  },
+  "op-superstar-dec5": {
+   "project": "LIV Sandton",
+   "title": "Hennessy Superstar Saturdays",
+   "detail": "DJ screen opener - LIV Sandton, Superstar Saturdays 5 December, hosted by Kily, Senita and Tshego",
+   "sections": [
+    "Openers"
+   ],
+   "onSite": true,
+   "file": "op-superstar-dec5.mp4",
+   "poster": "bts/op-superstar-dec5.jpg",
+   "preview": "bts/op-superstar-dec5-loop.mp4",
+   "local": true,
+   "streamId": ""
   }
  }
 }

@@ -882,6 +882,11 @@ window.MG_VIDEO_CONFIG = {
    "file": "op-mber-classics-twist.mp4",
    "streamId": "",
    "local": true
+  },
+  "op-superstar-dec5": {
+   "file": "op-superstar-dec5.mp4",
+   "streamId": "",
+   "local": true
   }
  }
 };
