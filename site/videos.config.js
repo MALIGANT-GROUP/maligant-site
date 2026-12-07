@@ -887,6 +887,46 @@ window.MG_VIDEO_CONFIG = {
    "file": "op-superstar-dec5.mp4",
    "streamId": "",
    "local": true
+  },
+  "op-celavi-sat-dec5": {
+   "file": "op-celavi-sat-dec5.mp4",
+   "streamId": "",
+   "local": true
+  },
+  "op-mber-rhythm-glow-dec5": {
+   "file": "op-mber-rhythm-glow-dec5.mp4",
+   "streamId": "",
+   "local": true
+  },
+  "op-saga-dec6": {
+   "file": "op-saga-dec6.mp4",
+   "streamId": "",
+   "local": true
+  },
+  "op-mber-seventh-dec6": {
+   "file": "op-mber-seventh-dec6.mp4",
+   "streamId": "",
+   "local": true
+  },
+  "op-celavi-christmas": {
+   "file": "op-celavi-christmas.mp4",
+   "streamId": "",
+   "local": true
+  },
+  "op-celavi-7colours": {
+   "file": "op-celavi-7colours.mp4",
+   "streamId": "",
+   "local": true
+  },
+  "dj-gazza-superstar": {
+   "file": "dj-gazza-superstar.mp4",
+   "streamId": "",
+   "local": true
+  },
+  "mg-homecoming-story": {
+   "file": "mg-homecoming-story.mp4",
+   "streamId": "",
+   "local": true
   }
  }
 };

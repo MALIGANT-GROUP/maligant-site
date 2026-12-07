@@ -2477,6 +2477,118 @@
    "preview": "bts/op-superstar-dec5-loop.mp4",
    "local": true,
    "streamId": ""
+  },
+  "op-celavi-sat-dec5": {
+   "project": "CE\u00b7LA\u00b7VI",
+   "title": "CE\u00b7LA\u00b7VI Saturdays",
+   "detail": "Welcome screen opener - CE\u00b7LA\u00b7VI Sandton, Saturday 5 December",
+   "sections": [
+    "Openers"
+   ],
+   "onSite": true,
+   "file": "op-celavi-sat-dec5.mp4",
+   "poster": "bts/op-celavi-sat-dec5.jpg",
+   "preview": "bts/op-celavi-sat-dec5-loop.mp4",
+   "local": true,
+   "streamId": ""
+  },
+  "op-mber-rhythm-glow-dec5": {
+   "project": "M-BER by LIV",
+   "title": "Rhythm & Glow",
+   "detail": "Welcome screen opener - M-BER by LIV, Saturday 5 December",
+   "sections": [
+    "Openers"
+   ],
+   "onSite": true,
+   "file": "op-mber-rhythm-glow-dec5.mp4",
+   "poster": "bts/op-mber-rhythm-glow-dec5.jpg",
+   "preview": "bts/op-mber-rhythm-glow-dec5-loop.mp4",
+   "local": true,
+   "streamId": ""
+  },
+  "op-saga-dec6": {
+   "project": "LIV Sandton",
+   "title": "Sunday Saga",
+   "detail": "DJ screen opener - LIV Sandton, Sunday Saga 6 December",
+   "sections": [
+    "Openers"
+   ],
+   "onSite": true,
+   "file": "op-saga-dec6.mp4",
+   "poster": "bts/op-saga-dec6.jpg",
+   "preview": "bts/op-saga-dec6-loop.mp4",
+   "local": true,
+   "streamId": ""
+  },
+  "op-mber-seventh-dec6": {
+   "project": "M-BER by LIV",
+   "title": "Seventh",
+   "detail": "Welcome screen opener - M-BER by LIV, Sunday 6 December",
+   "sections": [
+    "Openers"
+   ],
+   "onSite": true,
+   "file": "op-mber-seventh-dec6.mp4",
+   "poster": "bts/op-mber-seventh-dec6.jpg",
+   "preview": "bts/op-mber-seventh-dec6-loop.mp4",
+   "local": true,
+   "streamId": ""
+  },
+  "op-celavi-christmas": {
+   "project": "CE\u00b7LA\u00b7VI",
+   "title": "Christmas Menu",
+   "detail": "Promo screen - CE\u00b7LA\u00b7VI Sandton Christmas menu",
+   "sections": [
+    "Openers"
+   ],
+   "onSite": true,
+   "file": "op-celavi-christmas.mp4",
+   "poster": "bts/op-celavi-christmas.jpg",
+   "preview": "bts/op-celavi-christmas-loop.mp4",
+   "local": true,
+   "streamId": ""
+  },
+  "op-celavi-7colours": {
+   "project": "CE\u00b7LA\u00b7VI",
+   "title": "A Sunday 7 Colours Experience",
+   "detail": "Promo screen - CE\u00b7LA\u00b7VI Sandton, Served by Sine",
+   "sections": [
+    "Openers"
+   ],
+   "onSite": true,
+   "file": "op-celavi-7colours.mp4",
+   "poster": "bts/op-celavi-7colours.jpg",
+   "preview": "bts/op-celavi-7colours-loop.mp4",
+   "local": true,
+   "streamId": ""
+  },
+  "dj-gazza-superstar": {
+   "project": "LIV Sandton",
+   "title": "Gazza",
+   "detail": "LIV Sandton - Superstar Saturdays",
+   "sections": [
+    "DJ screens"
+   ],
+   "onSite": true,
+   "file": "dj-gazza-superstar.mp4",
+   "poster": "bts/dj-gazza-superstar.jpg",
+   "preview": "bts/dj-gazza-superstar-loop.mp4",
+   "local": true,
+   "streamId": ""
+  },
+  "mg-homecoming-story": {
+   "project": "Danko JazziQue Homecoming",
+   "title": "Homecoming Picnic 26",
+   "detail": "Animated story - 16 December, Alexandra",
+   "sections": [
+    "Motion graphics"
+   ],
+   "onSite": true,
+   "file": "mg-homecoming-story.mp4",
+   "poster": "bts/mg-homecoming-story.jpg",
+   "preview": "bts/mg-homecoming-story-loop.mp4",
+   "local": true,
+   "streamId": ""
   }
  }
 }
