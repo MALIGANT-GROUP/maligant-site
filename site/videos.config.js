@@ -927,6 +927,11 @@ window.MG_VIDEO_CONFIG = {
    "file": "mg-homecoming-story.mp4",
    "streamId": "",
    "local": true
+  },
+  "op-celavi-allure-dec11": {
+   "file": "op-celavi-allure-dec11.mp4",
+   "streamId": "",
+   "local": true
   }
  }
 };

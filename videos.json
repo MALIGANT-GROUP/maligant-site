@@ -2589,6 +2589,20 @@
    "preview": "bts/mg-homecoming-story-loop.mp4",
    "local": true,
    "streamId": ""
+  },
+  "op-celavi-allure-dec11": {
+   "project": "CE\u00b7LA\u00b7VI",
+   "title": "La Vi Allure",
+   "detail": "Welcome screen opener - CE\u00b7LA\u00b7VI Sandton, Friday 11 December, Venom's birthday celebration",
+   "sections": [
+    "Openers"
+   ],
+   "onSite": true,
+   "file": "op-celavi-allure-dec11.mp4",
+   "poster": "bts/op-celavi-allure-dec11.jpg",
+   "preview": "bts/op-celavi-allure-dec11-loop.mp4",
+   "local": true,
+   "streamId": ""
   }
  }
 }
