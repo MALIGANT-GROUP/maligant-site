@@ -932,6 +932,16 @@ window.MG_VIDEO_CONFIG = {
    "file": "op-celavi-allure-dec11.mp4",
    "streamId": "",
    "local": true
+  },
+  "op-mber-rhythm-glow-dec12": {
+   "file": "op-mber-rhythm-glow-dec12.mp4",
+   "streamId": "",
+   "local": true
+  },
+  "vdj-amber-dj-nel-dec12": {
+   "file": "vdj-amber-dj-nel-dec12.mp4",
+   "streamId": "",
+   "local": true
   }
  }
 };

@@ -2603,6 +2603,34 @@
    "preview": "bts/op-celavi-allure-dec11-loop.mp4",
    "local": true,
    "streamId": ""
+  },
+  "op-mber-rhythm-glow-dec12": {
+   "project": "M-BER by LIV",
+   "title": "Rhythm & Glow",
+   "detail": "Welcome screen opener - M-BER by LIV, Saturday 12 December",
+   "sections": [
+    "Openers"
+   ],
+   "onSite": true,
+   "file": "op-mber-rhythm-glow-dec12.mp4",
+   "poster": "bts/op-mber-rhythm-glow-dec12.jpg",
+   "preview": "bts/op-mber-rhythm-glow-dec12-loop.mp4",
+   "local": true,
+   "streamId": ""
+  },
+  "vdj-amber-dj-nel-dec12": {
+   "project": "DJ Nel",
+   "title": "DJ Nel",
+   "detail": "M-BER by LIV - Rhythm & Glow, Sounds by DJ Nel",
+   "sections": [
+    "Vertical DJ screens"
+   ],
+   "onSite": true,
+   "file": "vdj-amber-dj-nel-dec12.mp4",
+   "poster": "bts/vdj-amber-dj-nel-dec12.jpg",
+   "preview": "bts/vdj-amber-dj-nel-dec12-loop.mp4",
+   "local": true,
+   "streamId": ""
   }
  }
 }
