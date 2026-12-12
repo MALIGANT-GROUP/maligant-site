@@ -2687,6 +2687,34 @@
    "preview": "bts/op-celavi-sat-dec12-loop.mp4",
    "local": true,
    "streamId": ""
+  },
+  "op-mber-seventh-dec13": {
+   "project": "M-BER by LIV",
+   "title": "Seventh",
+   "detail": "Welcome screen opener - M-BER by LIV, Sunday 13 December",
+   "sections": [
+    "Openers"
+   ],
+   "onSite": true,
+   "file": "op-mber-seventh-dec13.mp4",
+   "poster": "bts/op-mber-seventh-dec13.jpg",
+   "preview": "bts/op-mber-seventh-dec13-loop.mp4",
+   "local": true,
+   "streamId": ""
+  },
+  "vdj-amber-darkhorse-dec13": {
+   "project": "Darkhorse",
+   "title": "Darkhorse",
+   "detail": "M-BER by LIV - Seventh, Sounds by Darkhorse",
+   "sections": [
+    "Vertical DJ screens"
+   ],
+   "onSite": true,
+   "file": "vdj-amber-darkhorse-dec13.mp4",
+   "poster": "bts/vdj-amber-darkhorse-dec13.jpg",
+   "preview": "bts/vdj-amber-darkhorse-dec13-loop.mp4",
+   "local": true,
+   "streamId": ""
   }
  }
 }

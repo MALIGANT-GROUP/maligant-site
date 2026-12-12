@@ -962,6 +962,16 @@ window.MG_VIDEO_CONFIG = {
    "file": "op-celavi-sat-dec12.mp4",
    "streamId": "",
    "local": true
+  },
+  "op-mber-seventh-dec13": {
+   "file": "op-mber-seventh-dec13.mp4",
+   "streamId": "",
+   "local": true
+  },
+  "vdj-amber-darkhorse-dec13": {
+   "file": "vdj-amber-darkhorse-dec13.mp4",
+   "streamId": "",
+   "local": true
   }
  }
 };
