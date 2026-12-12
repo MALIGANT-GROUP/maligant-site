@@ -952,6 +952,16 @@ window.MG_VIDEO_CONFIG = {
    "file": "dj-darque-superstar-dec12.mp4",
    "streamId": "",
    "local": true
+  },
+  "vdj-celavi-venom-dec11": {
+   "file": "vdj-celavi-venom-dec11.mp4",
+   "streamId": "",
+   "local": true
+  },
+  "op-celavi-sat-dec12": {
+   "file": "op-celavi-sat-dec12.mp4",
+   "streamId": "",
+   "local": true
   }
  }
 };

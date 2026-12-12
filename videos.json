@@ -2659,6 +2659,34 @@
    "preview": "bts/dj-darque-superstar-dec12-loop.mp4",
    "local": true,
    "streamId": ""
+  },
+  "vdj-celavi-venom-dec11": {
+   "project": "CE\u00b7LA\u00b7VI",
+   "title": "Venom",
+   "detail": "Vertical DJ screen - CE\u00b7LA\u00b7VI Sandton, La Vi Allure, Friday 11 December",
+   "sections": [
+    "Vertical DJ screens"
+   ],
+   "onSite": true,
+   "file": "vdj-celavi-venom-dec11.mp4",
+   "poster": "bts/vdj-celavi-venom-dec11.jpg",
+   "preview": "bts/vdj-celavi-venom-dec11-loop.mp4",
+   "local": true,
+   "streamId": ""
+  },
+  "op-celavi-sat-dec12": {
+   "project": "CE\u00b7LA\u00b7VI",
+   "title": "CE\u00b7LA\u00b7VI Saturdays",
+   "detail": "Welcome screen opener - CE\u00b7LA\u00b7VI Sandton, Saturday 12 December",
+   "sections": [
+    "Openers"
+   ],
+   "onSite": true,
+   "file": "op-celavi-sat-dec12.mp4",
+   "poster": "bts/op-celavi-sat-dec12.jpg",
+   "preview": "bts/op-celavi-sat-dec12-loop.mp4",
+   "local": true,
+   "streamId": ""
   }
  }
 }
