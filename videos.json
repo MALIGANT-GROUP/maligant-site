@@ -2631,6 +2631,34 @@
    "preview": "bts/vdj-amber-dj-nel-dec12-loop.mp4",
    "local": true,
    "streamId": ""
+  },
+  "op-superstar-dec12": {
+   "project": "LIV Sandton",
+   "title": "Hennessy Superstar Saturdays",
+   "detail": "DJ screen opener - LIV Sandton, Saturday 12 December",
+   "sections": [
+    "Openers"
+   ],
+   "onSite": true,
+   "file": "op-superstar-dec12.mp4",
+   "poster": "bts/op-superstar-dec12.jpg",
+   "preview": "bts/op-superstar-dec12-loop.mp4",
+   "local": true,
+   "streamId": ""
+  },
+  "dj-darque-superstar-dec12": {
+   "project": "Darque",
+   "title": "Darque",
+   "detail": "LIV Sandton - Hennessy Superstar Saturdays, Sounds by Darque",
+   "sections": [
+    "DJ screens"
+   ],
+   "onSite": true,
+   "file": "dj-darque-superstar-dec12.mp4",
+   "poster": "bts/dj-darque-superstar-dec12.jpg",
+   "preview": "bts/dj-darque-superstar-dec12-loop.mp4",
+   "local": true,
+   "streamId": ""
   }
  }
 }

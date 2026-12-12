@@ -942,6 +942,16 @@ window.MG_VIDEO_CONFIG = {
    "file": "vdj-amber-dj-nel-dec12.mp4",
    "streamId": "",
    "local": true
+  },
+  "op-superstar-dec12": {
+   "file": "op-superstar-dec12.mp4",
+   "streamId": "",
+   "local": true
+  },
+  "dj-darque-superstar-dec12": {
+   "file": "dj-darque-superstar-dec12.mp4",
+   "streamId": "",
+   "local": true
   }
  }
 };
