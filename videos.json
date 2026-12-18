@@ -2743,6 +2743,34 @@
    "preview": "bts/vdj-amber-shakes-les-dec18-loop.mp4",
    "local": true,
    "streamId": ""
+  },
+  "op-fr3qncy-dec18": {
+   "project": "LIV Sandton",
+   "title": "FR3QNCY Fridays",
+   "detail": "DJ screen opener - LIV Sandton, Friday 18 December",
+   "sections": [
+    "Openers"
+   ],
+   "onSite": true,
+   "file": "op-fr3qncy-dec18.mp4",
+   "poster": "bts/op-fr3qncy-dec18.jpg",
+   "preview": "bts/op-fr3qncy-dec18-loop.mp4",
+   "local": true,
+   "streamId": ""
+  },
+  "dj-eastconnect-fr3qncy-dec18": {
+   "project": "East Connect",
+   "title": "East Connect",
+   "detail": "LIV Sandton - FR3QNCY Fridays, Sounds by East Connect",
+   "sections": [
+    "DJ screens"
+   ],
+   "onSite": true,
+   "file": "dj-eastconnect-fr3qncy-dec18.mp4",
+   "poster": "bts/dj-eastconnect-fr3qncy-dec18.jpg",
+   "preview": "bts/dj-eastconnect-fr3qncy-dec18-loop.mp4",
+   "local": true,
+   "streamId": ""
   }
  }
 }

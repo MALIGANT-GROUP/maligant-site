@@ -982,6 +982,16 @@ window.MG_VIDEO_CONFIG = {
    "file": "vdj-amber-shakes-les-dec18.mp4",
    "streamId": "",
    "local": true
+  },
+  "op-fr3qncy-dec18": {
+   "file": "op-fr3qncy-dec18.mp4",
+   "streamId": "",
+   "local": true
+  },
+  "dj-eastconnect-fr3qncy-dec18": {
+   "file": "dj-eastconnect-fr3qncy-dec18.mp4",
+   "streamId": "",
+   "local": true
   }
  }
 };
