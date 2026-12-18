@@ -2715,6 +2715,34 @@
    "preview": "bts/vdj-amber-darkhorse-dec13-loop.mp4",
    "local": true,
    "streamId": ""
+  },
+  "op-mber-mberssy-dec18": {
+   "project": "M-BER by LIV",
+   "title": "M-BERSSY",
+   "detail": "Welcome screen opener - M-BER by LIV, Friday 18 December",
+   "sections": [
+    "Openers"
+   ],
+   "onSite": true,
+   "file": "op-mber-mberssy-dec18.mp4",
+   "poster": "bts/op-mber-mberssy-dec18.jpg",
+   "preview": "bts/op-mber-mberssy-dec18-loop.mp4",
+   "local": true,
+   "streamId": ""
+  },
+  "vdj-amber-shakes-les-dec18": {
+   "project": "Shakes & Les",
+   "title": "Shakes & Les",
+   "detail": "M-BER by LIV - M-BERSSY, Ambassador Shakes & Les",
+   "sections": [
+    "Vertical DJ screens"
+   ],
+   "onSite": true,
+   "file": "vdj-amber-shakes-les-dec18.mp4",
+   "poster": "bts/vdj-amber-shakes-les-dec18.jpg",
+   "preview": "bts/vdj-amber-shakes-les-dec18-loop.mp4",
+   "local": true,
+   "streamId": ""
   }
  }
 }

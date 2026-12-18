@@ -1,6 +1,6 @@
 // Netlify build step: turns videos.json (+ the CF_STREAM_CUSTOMER_CODE environment variable)
 // into site/videos.config.js, and stops the deploy if any portfolio video would have no HD source.
-import { readFileSync, writeFileSync } from "node:fs";
+import { existsSync, readFileSync, writeFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
 
@@ -16,6 +16,10 @@ const missing = Object.entries(cfg.videos).filter(([, v]) => v.onSite && !v.loca
 const bad = Object.entries(cfg.videos).filter(([, v]) => v.streamId && !okId(v.streamId));
 bad.forEach(([k, v]) => problems.push(`${k}: "${v.streamId}" is not a Cloudflare video ID (32 letters/numbers).`));
 if (missing.length) problems.push(`${missing.length} portfolio videos have no Cloudflare video ID yet: ${missing.map(([k]) => k).join(", ")}`);
+
+// Cards load the small cover in bts/sm/, so a clip without one would show as a blank image.
+const noCover = Object.entries(cfg.videos).filter(([k, v]) => v.onSite && !existsSync(join(root, "site", "bts", "sm", k + ".jpg"))).map(([k]) => k);
+if (noCover.length) problems.push(`No small cover in site/bts/sm/ for: ${noCover.join(", ")}`);
 
 const out = {
   customerCode: code,

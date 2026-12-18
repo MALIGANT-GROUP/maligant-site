@@ -93,3 +93,6 @@ You can still deploy before all 162 are uploaded (to launch with part of the lib
 - **Replace a video:** upload the new file to Stream, put its new ID in `videos.json` (or run `import-stream-ids.mjs`), and push.
 - **Check locally:** run `node scripts/build-config.mjs` and read the summary line, for example `Cloudflare Stream: 147/147 popup videos linked; 11 banner/slider videos play from the site.`
 - **Backup:** the HD zip parts hold every original HD file, plus a full-HD copy of each poster and preview.
+
+## New this month
+The row fills itself from the dates. Give every new opener, screen or flyer `date:"YYYY-MM-DD"` in `OPENERS`, `DJS`, `VDJS` or `GRAPHICS` (`site/index.html`) and add its small cover to `site/bts/sm/` (560 px wide landscape, 400 px portrait). It shows the newest opener and screen per venue and the newest flyer per night. When the month ends, they move to the front of their own rows and older work moves back.

@@ -972,6 +972,16 @@ window.MG_VIDEO_CONFIG = {
    "file": "vdj-amber-darkhorse-dec13.mp4",
    "streamId": "",
    "local": true
+  },
+  "op-mber-mberssy-dec18": {
+   "file": "op-mber-mberssy-dec18.mp4",
+   "streamId": "",
+   "local": true
+  },
+  "vdj-amber-shakes-les-dec18": {
+   "file": "vdj-amber-shakes-les-dec18.mp4",
+   "streamId": "",
+   "local": true
   }
  }
 };
