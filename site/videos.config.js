@@ -1012,6 +1012,16 @@ window.MG_VIDEO_CONFIG = {
    "file": "vdj-amber-shaun101-dec19.mp4",
    "streamId": "",
    "local": true
+  },
+  "op-celavi-sat-dec19": {
+   "file": "op-celavi-sat-dec19.mp4",
+   "streamId": "",
+   "local": true
+  },
+  "vdj-celavi-sykes-dec19": {
+   "file": "vdj-celavi-sykes-dec19.mp4",
+   "streamId": "",
+   "local": true
   }
  }
 };

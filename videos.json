@@ -2827,6 +2827,34 @@
    "preview": "bts/vdj-amber-shaun101-dec19-loop.mp4",
    "local": true,
    "streamId": ""
+  },
+  "op-celavi-sat-dec19": {
+   "project": "CE\u00b7LA\u00b7VI",
+   "title": "CE\u00b7LA\u00b7VI Saturdays",
+   "detail": "Welcome screen opener - CE\u00b7LA\u00b7VI Sandton, Saturday 19 December",
+   "sections": [
+    "Openers"
+   ],
+   "onSite": true,
+   "file": "op-celavi-sat-dec19.mp4",
+   "poster": "bts/op-celavi-sat-dec19.jpg",
+   "preview": "bts/op-celavi-sat-dec19-loop.mp4",
+   "local": true,
+   "streamId": ""
+  },
+  "vdj-celavi-sykes-dec19": {
+   "project": "CE\u00b7LA\u00b7VI",
+   "title": "Sykes",
+   "detail": "Vertical DJ screen - CE\u00b7LA\u00b7VI Sandton, Saturday 19 December",
+   "sections": [
+    "Vertical DJ screens"
+   ],
+   "onSite": true,
+   "file": "vdj-celavi-sykes-dec19.mp4",
+   "poster": "bts/vdj-celavi-sykes-dec19.jpg",
+   "preview": "bts/vdj-celavi-sykes-dec19-loop.mp4",
+   "local": true,
+   "streamId": ""
   }
  }
 }
