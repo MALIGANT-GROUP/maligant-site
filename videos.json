@@ -2799,6 +2799,34 @@
    "preview": "bts/dj-speedsta-superstar-dec19-loop.mp4",
    "local": true,
    "streamId": ""
+  },
+  "op-mber-rhythm-glow-dec19": {
+   "project": "M-BER by LIV",
+   "title": "Rhythm & Glow",
+   "detail": "Welcome screen opener - M-BER by LIV, Saturday 19 December",
+   "sections": [
+    "Openers"
+   ],
+   "onSite": true,
+   "file": "op-mber-rhythm-glow-dec19.mp4",
+   "poster": "bts/op-mber-rhythm-glow-dec19.jpg",
+   "preview": "bts/op-mber-rhythm-glow-dec19-loop.mp4",
+   "local": true,
+   "streamId": ""
+  },
+  "vdj-amber-shaun101-dec19": {
+   "project": "Shaun 101",
+   "title": "Shaun 101",
+   "detail": "M-BER by LIV - Rhythm & Glow, Sounds by Shaun 101",
+   "sections": [
+    "Vertical DJ screens"
+   ],
+   "onSite": true,
+   "file": "vdj-amber-shaun101-dec19.mp4",
+   "poster": "bts/vdj-amber-shaun101-dec19.jpg",
+   "preview": "bts/vdj-amber-shaun101-dec19-loop.mp4",
+   "local": true,
+   "streamId": ""
   }
  }
 }

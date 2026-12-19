@@ -1002,6 +1002,16 @@ window.MG_VIDEO_CONFIG = {
    "file": "dj-speedsta-superstar-dec19.mp4",
    "streamId": "",
    "local": true
+  },
+  "op-mber-rhythm-glow-dec19": {
+   "file": "op-mber-rhythm-glow-dec19.mp4",
+   "streamId": "",
+   "local": true
+  },
+  "vdj-amber-shaun101-dec19": {
+   "file": "vdj-amber-shaun101-dec19.mp4",
+   "streamId": "",
+   "local": true
   }
  }
 };
