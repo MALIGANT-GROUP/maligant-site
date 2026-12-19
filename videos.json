@@ -2771,6 +2771,34 @@
    "preview": "bts/dj-eastconnect-fr3qncy-dec18-loop.mp4",
    "local": true,
    "streamId": ""
+  },
+  "op-superstar-dec19": {
+   "project": "LIV Sandton",
+   "title": "Hennessy Superstar Saturdays",
+   "detail": "DJ screen opener - LIV Sandton, Saturday 19 December",
+   "sections": [
+    "Openers"
+   ],
+   "onSite": true,
+   "file": "op-superstar-dec19.mp4",
+   "poster": "bts/op-superstar-dec19.jpg",
+   "preview": "bts/op-superstar-dec19-loop.mp4",
+   "local": true,
+   "streamId": ""
+  },
+  "dj-speedsta-superstar-dec19": {
+   "project": "Speedsta",
+   "title": "Speedsta",
+   "detail": "LIV Sandton - Hennessy Superstar Saturdays, Sounds by Speedsta",
+   "sections": [
+    "DJ screens"
+   ],
+   "onSite": true,
+   "file": "dj-speedsta-superstar-dec19.mp4",
+   "poster": "bts/dj-speedsta-superstar-dec19.jpg",
+   "preview": "bts/dj-speedsta-superstar-dec19-loop.mp4",
+   "local": true,
+   "streamId": ""
   }
  }
 }

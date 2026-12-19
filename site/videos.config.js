@@ -992,6 +992,16 @@ window.MG_VIDEO_CONFIG = {
    "file": "dj-eastconnect-fr3qncy-dec18.mp4",
    "streamId": "",
    "local": true
+  },
+  "op-superstar-dec19": {
+   "file": "op-superstar-dec19.mp4",
+   "streamId": "",
+   "local": true
+  },
+  "dj-speedsta-superstar-dec19": {
+   "file": "dj-speedsta-superstar-dec19.mp4",
+   "streamId": "",
+   "local": true
   }
  }
 };
