@@ -1042,6 +1042,66 @@ window.MG_VIDEO_CONFIG = {
    "file": "vdj-celavi-leehleza-dec20.mp4",
    "streamId": "",
    "local": true
+  },
+  "op-uncool-friends-dec20": {
+   "file": "op-uncool-friends-dec20.mp4",
+   "streamId": "",
+   "local": true
+  },
+  "dj-uncool-kabza-dec20": {
+   "file": "dj-uncool-kabza-dec20.mp4",
+   "streamId": "",
+   "local": true
+  },
+  "dj-uncool-mc-dec20": {
+   "file": "dj-uncool-mc-dec20.mp4",
+   "streamId": "",
+   "local": true
+  },
+  "dj-uncool-shakesles-dec20": {
+   "file": "dj-uncool-shakesles-dec20.mp4",
+   "streamId": "",
+   "local": true
+  },
+  "dj-uncool-stixx-dec20": {
+   "file": "dj-uncool-stixx-dec20.mp4",
+   "streamId": "",
+   "local": true
+  },
+  "dj-uncool-xduppy-dec20": {
+   "file": "dj-uncool-xduppy-dec20.mp4",
+   "streamId": "",
+   "local": true
+  },
+  "dj-uncool-leehleza-dec20": {
+   "file": "dj-uncool-leehleza-dec20.mp4",
+   "streamId": "",
+   "local": true
+  },
+  "dj-uncool-tycoon-dec20": {
+   "file": "dj-uncool-tycoon-dec20.mp4",
+   "streamId": "",
+   "local": true
+  },
+  "dj-uncool-thatohatsi-dec20": {
+   "file": "dj-uncool-thatohatsi-dec20.mp4",
+   "streamId": "",
+   "local": true
+  },
+  "dj-uncool-leemckrazy-dec20": {
+   "file": "dj-uncool-leemckrazy-dec20.mp4",
+   "streamId": "",
+   "local": true
+  },
+  "dj-uncool-visuals-dec20": {
+   "file": "dj-uncool-visuals-dec20.mp4",
+   "streamId": "",
+   "local": true
+  },
+  "dj-uncool-logo-dec20": {
+   "file": "dj-uncool-logo-dec20.mp4",
+   "streamId": "",
+   "local": true
   }
  }
 };

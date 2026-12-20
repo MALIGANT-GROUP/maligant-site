@@ -2911,6 +2911,174 @@
    "preview": "bts/vdj-celavi-leehleza-dec20-loop.mp4",
    "local": true,
    "streamId": ""
+  },
+  "op-uncool-friends-dec20": {
+   "project": "Uncool & Friends",
+   "title": "Uncool & Friends",
+   "detail": "Full stage opener - Uncool MC, Springs, Sunday 20 December",
+   "sections": [
+    "Openers"
+   ],
+   "onSite": true,
+   "file": "op-uncool-friends-dec20.mp4",
+   "poster": "bts/op-uncool-friends-dec20.jpg",
+   "preview": "bts/op-uncool-friends-dec20-loop.mp4",
+   "local": true,
+   "streamId": ""
+  },
+  "dj-uncool-kabza-dec20": {
+   "project": "Uncool & Friends",
+   "title": "Kabza De Small",
+   "detail": "Uncool & Friends - Full stage screens, Sounds by Kabza De Small",
+   "sections": [
+    "Uncool & Friends"
+   ],
+   "onSite": true,
+   "file": "dj-uncool-kabza-dec20.mp4",
+   "poster": "bts/dj-uncool-kabza-dec20.jpg",
+   "preview": "bts/dj-uncool-kabza-dec20-loop.mp4",
+   "local": true,
+   "streamId": ""
+  },
+  "dj-uncool-mc-dec20": {
+   "project": "Uncool & Friends",
+   "title": "Uncool MC",
+   "detail": "Uncool & Friends - Full stage screens, Presented by Uncool MC",
+   "sections": [
+    "Uncool & Friends"
+   ],
+   "onSite": true,
+   "file": "dj-uncool-mc-dec20.mp4",
+   "poster": "bts/dj-uncool-mc-dec20.jpg",
+   "preview": "bts/dj-uncool-mc-dec20-loop.mp4",
+   "local": true,
+   "streamId": ""
+  },
+  "dj-uncool-shakesles-dec20": {
+   "project": "Uncool & Friends",
+   "title": "Shakes & Les",
+   "detail": "Uncool & Friends - Full stage screens, Sounds by Shakes & Les",
+   "sections": [
+    "Uncool & Friends"
+   ],
+   "onSite": true,
+   "file": "dj-uncool-shakesles-dec20.mp4",
+   "poster": "bts/dj-uncool-shakesles-dec20.jpg",
+   "preview": "bts/dj-uncool-shakesles-dec20-loop.mp4",
+   "local": true,
+   "streamId": ""
+  },
+  "dj-uncool-stixx-dec20": {
+   "project": "Uncool & Friends",
+   "title": "Stixx",
+   "detail": "Uncool & Friends - Full stage screens, Sounds by Stixx",
+   "sections": [
+    "Uncool & Friends"
+   ],
+   "onSite": true,
+   "file": "dj-uncool-stixx-dec20.mp4",
+   "poster": "bts/dj-uncool-stixx-dec20.jpg",
+   "preview": "bts/dj-uncool-stixx-dec20-loop.mp4",
+   "local": true,
+   "streamId": ""
+  },
+  "dj-uncool-xduppy-dec20": {
+   "project": "Uncool & Friends",
+   "title": "Xduppy",
+   "detail": "Uncool & Friends - Full stage screens, Sounds by Xduppy",
+   "sections": [
+    "Uncool & Friends"
+   ],
+   "onSite": true,
+   "file": "dj-uncool-xduppy-dec20.mp4",
+   "poster": "bts/dj-uncool-xduppy-dec20.jpg",
+   "preview": "bts/dj-uncool-xduppy-dec20-loop.mp4",
+   "local": true,
+   "streamId": ""
+  },
+  "dj-uncool-leehleza-dec20": {
+   "project": "Uncool & Friends",
+   "title": "Leehleza",
+   "detail": "Uncool & Friends - Full stage screens, Sounds by Leehleza",
+   "sections": [
+    "Uncool & Friends"
+   ],
+   "onSite": true,
+   "file": "dj-uncool-leehleza-dec20.mp4",
+   "poster": "bts/dj-uncool-leehleza-dec20.jpg",
+   "preview": "bts/dj-uncool-leehleza-dec20-loop.mp4",
+   "local": true,
+   "streamId": ""
+  },
+  "dj-uncool-tycoon-dec20": {
+   "project": "Uncool & Friends",
+   "title": "Tycoon",
+   "detail": "Uncool & Friends - Full stage screens, Sounds by Tycoon",
+   "sections": [
+    "Uncool & Friends"
+   ],
+   "onSite": true,
+   "file": "dj-uncool-tycoon-dec20.mp4",
+   "poster": "bts/dj-uncool-tycoon-dec20.jpg",
+   "preview": "bts/dj-uncool-tycoon-dec20-loop.mp4",
+   "local": true,
+   "streamId": ""
+  },
+  "dj-uncool-thatohatsi-dec20": {
+   "project": "Uncool & Friends",
+   "title": "Thatohatsi",
+   "detail": "Uncool & Friends - Full stage screens, Live performance by Thatohatsi",
+   "sections": [
+    "Uncool & Friends"
+   ],
+   "onSite": true,
+   "file": "dj-uncool-thatohatsi-dec20.mp4",
+   "poster": "bts/dj-uncool-thatohatsi-dec20.jpg",
+   "preview": "bts/dj-uncool-thatohatsi-dec20-loop.mp4",
+   "local": true,
+   "streamId": ""
+  },
+  "dj-uncool-leemckrazy-dec20": {
+   "project": "Uncool & Friends",
+   "title": "Leemckrazy",
+   "detail": "Uncool & Friends - Full stage screens, Live performance by Leemckrazy",
+   "sections": [
+    "Uncool & Friends"
+   ],
+   "onSite": true,
+   "file": "dj-uncool-leemckrazy-dec20.mp4",
+   "poster": "bts/dj-uncool-leemckrazy-dec20.jpg",
+   "preview": "bts/dj-uncool-leemckrazy-dec20-loop.mp4",
+   "local": true,
+   "streamId": ""
+  },
+  "dj-uncool-visuals-dec20": {
+   "project": "Uncool & Friends",
+   "title": "Stage Visuals",
+   "detail": "Uncool & Friends - Full stage screens, Loop visuals between sets",
+   "sections": [
+    "Uncool & Friends"
+   ],
+   "onSite": true,
+   "file": "dj-uncool-visuals-dec20.mp4",
+   "poster": "bts/dj-uncool-visuals-dec20.jpg",
+   "preview": "bts/dj-uncool-visuals-dec20-loop.mp4",
+   "local": true,
+   "streamId": ""
+  },
+  "dj-uncool-logo-dec20": {
+   "project": "Uncool & Friends",
+   "title": "Uncool & Friends",
+   "detail": "Uncool & Friends - Full stage screens, Logo loop",
+   "sections": [
+    "Uncool & Friends"
+   ],
+   "onSite": true,
+   "file": "dj-uncool-logo-dec20.mp4",
+   "poster": "bts/dj-uncool-logo-dec20.jpg",
+   "preview": "bts/dj-uncool-logo-dec20-loop.mp4",
+   "local": true,
+   "streamId": ""
   }
  }
 }
