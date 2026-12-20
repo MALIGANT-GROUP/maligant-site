@@ -1032,6 +1032,16 @@ window.MG_VIDEO_CONFIG = {
    "file": "dj-toss-magiccity-dec20.mp4",
    "streamId": "",
    "local": true
+  },
+  "op-celavi-sept-sunday-dec20": {
+   "file": "op-celavi-sept-sunday-dec20.mp4",
+   "streamId": "",
+   "local": true
+  },
+  "vdj-celavi-leehleza-dec20": {
+   "file": "vdj-celavi-leehleza-dec20.mp4",
+   "streamId": "",
+   "local": true
   }
  }
 };

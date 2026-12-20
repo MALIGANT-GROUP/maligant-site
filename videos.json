@@ -2883,6 +2883,34 @@
    "preview": "bts/dj-toss-magiccity-dec20-loop.mp4",
    "local": true,
    "streamId": ""
+  },
+  "op-celavi-sept-sunday-dec20": {
+   "project": "CE\u00b7LA\u00b7VI",
+   "title": "Sept Sunday",
+   "detail": "Welcome screen opener - CE\u00b7LA\u00b7VI Sandton, Sunday 20 December",
+   "sections": [
+    "Openers"
+   ],
+   "onSite": true,
+   "file": "op-celavi-sept-sunday-dec20.mp4",
+   "poster": "bts/op-celavi-sept-sunday-dec20.jpg",
+   "preview": "bts/op-celavi-sept-sunday-dec20-loop.mp4",
+   "local": true,
+   "streamId": ""
+  },
+  "vdj-celavi-leehleza-dec20": {
+   "project": "CE\u00b7LA\u00b7VI",
+   "title": "Leehleza",
+   "detail": "Vertical DJ screen - CE\u00b7LA\u00b7VI Sandton, Sunday 20 December",
+   "sections": [
+    "Vertical DJ screens"
+   ],
+   "onSite": true,
+   "file": "vdj-celavi-leehleza-dec20.mp4",
+   "poster": "bts/vdj-celavi-leehleza-dec20.jpg",
+   "preview": "bts/vdj-celavi-leehleza-dec20-loop.mp4",
+   "local": true,
+   "streamId": ""
   }
  }
 }
