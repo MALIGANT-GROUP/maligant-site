@@ -1022,6 +1022,16 @@ window.MG_VIDEO_CONFIG = {
    "file": "vdj-celavi-sykes-dec19.mp4",
    "streamId": "",
    "local": true
+  },
+  "op-saga-magiccity-dec20": {
+   "file": "op-saga-magiccity-dec20.mp4",
+   "streamId": "",
+   "local": true
+  },
+  "dj-toss-magiccity-dec20": {
+   "file": "dj-toss-magiccity-dec20.mp4",
+   "streamId": "",
+   "local": true
   }
  }
 };

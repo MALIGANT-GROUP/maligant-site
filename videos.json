@@ -2855,6 +2855,34 @@
    "preview": "bts/vdj-celavi-sykes-dec19-loop.mp4",
    "local": true,
    "streamId": ""
+  },
+  "op-saga-magiccity-dec20": {
+   "project": "LIV Sandton",
+   "title": "Sunday Saga: Magic City",
+   "detail": "DJ screen opener - LIV Sandton, Sunday 20 December",
+   "sections": [
+    "Openers"
+   ],
+   "onSite": true,
+   "file": "op-saga-magiccity-dec20.mp4",
+   "poster": "bts/op-saga-magiccity-dec20.jpg",
+   "preview": "bts/op-saga-magiccity-dec20-loop.mp4",
+   "local": true,
+   "streamId": ""
+  },
+  "dj-toss-magiccity-dec20": {
+   "project": "Toss",
+   "title": "Toss",
+   "detail": "LIV Sandton - Sunday Saga Magic City, Sounds by Toss",
+   "sections": [
+    "DJ screens"
+   ],
+   "onSite": true,
+   "file": "dj-toss-magiccity-dec20.mp4",
+   "poster": "bts/dj-toss-magiccity-dec20.jpg",
+   "preview": "bts/dj-toss-magiccity-dec20-loop.mp4",
+   "local": true,
+   "streamId": ""
   }
  }
 }
