@@ -1102,6 +1102,16 @@ window.MG_VIDEO_CONFIG = {
    "file": "dj-uncool-logo-dec20.mp4",
    "streamId": "",
    "local": true
+  },
+  "op-fr3qncy-xmas-dec25": {
+   "file": "op-fr3qncy-xmas-dec25.mp4",
+   "streamId": "",
+   "local": true
+  },
+  "dj-ezra-fr3qncy-dec25": {
+   "file": "dj-ezra-fr3qncy-dec25.mp4",
+   "streamId": "",
+   "local": true
   }
  }
 };

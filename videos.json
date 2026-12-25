@@ -3079,6 +3079,34 @@
    "preview": "bts/dj-uncool-logo-dec20-loop.mp4",
    "local": true,
    "streamId": ""
+  },
+  "op-fr3qncy-xmas-dec25": {
+   "project": "LIV Sandton",
+   "title": "FR3QNCY Fridays: Xmas at LIV",
+   "detail": "DJ screen opener - LIV Sandton, Friday 25 December",
+   "sections": [
+    "Openers"
+   ],
+   "onSite": true,
+   "file": "op-fr3qncy-xmas-dec25.mp4",
+   "poster": "bts/op-fr3qncy-xmas-dec25.jpg",
+   "preview": "bts/op-fr3qncy-xmas-dec25-loop.mp4",
+   "local": true,
+   "streamId": ""
+  },
+  "dj-ezra-fr3qncy-dec25": {
+   "project": "Ezra",
+   "title": "Ezra",
+   "detail": "LIV Sandton - FR3QNCY Fridays: Xmas at LIV, Sounds by Ezra",
+   "sections": [
+    "DJ screens"
+   ],
+   "onSite": true,
+   "file": "dj-ezra-fr3qncy-dec25.mp4",
+   "poster": "bts/dj-ezra-fr3qncy-dec25.jpg",
+   "preview": "bts/dj-ezra-fr3qncy-dec25-loop.mp4",
+   "local": true,
+   "streamId": ""
   }
  }
 }
