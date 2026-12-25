@@ -3107,6 +3107,118 @@
    "preview": "bts/dj-ezra-fr3qncy-dec25-loop.mp4",
    "local": true,
    "streamId": ""
+  },
+  "vdj-celavi-ayandamvp-dec24": {
+   "project": "CE\u00b7LA\u00b7VI",
+   "title": "AyandaMVP",
+   "detail": "Vertical DJ screen - CE\u00b7LA\u00b7VI Sandton, Laconic Thursdays, 24 December",
+   "sections": [
+    "Vertical DJ screens"
+   ],
+   "onSite": true,
+   "file": "vdj-celavi-ayandamvp-dec24.mp4",
+   "poster": "bts/vdj-celavi-ayandamvp-dec24.jpg",
+   "preview": "bts/vdj-celavi-ayandamvp-dec24-loop.mp4",
+   "local": true,
+   "streamId": ""
+  },
+  "vdj-amber-mscosmo-dec24": {
+   "project": "M-BER by LIV",
+   "title": "MsCosmo",
+   "detail": "Vertical DJ screen - M-BER by LIV, Secret Society, Thursday 24 December",
+   "sections": [
+    "Vertical DJ screens"
+   ],
+   "onSite": true,
+   "file": "vdj-amber-mscosmo-dec24.mp4",
+   "poster": "bts/vdj-amber-mscosmo-dec24.jpg",
+   "preview": "bts/vdj-amber-mscosmo-dec24-loop.mp4",
+   "local": true,
+   "streamId": ""
+  },
+  "dj-stopper-highsociety-dec24": {
+   "project": "LIV Sandton",
+   "title": "Stopper",
+   "detail": "LIV Sandton - High Society, Sounds by Stopper",
+   "sections": [
+    "DJ screens"
+   ],
+   "onSite": true,
+   "file": "dj-stopper-highsociety-dec24.mp4",
+   "poster": "bts/dj-stopper-highsociety-dec24.jpg",
+   "preview": "bts/dj-stopper-highsociety-dec24-loop.mp4",
+   "local": true,
+   "streamId": ""
+  },
+  "dj-venom-superstar-dec26": {
+   "project": "LIV Sandton",
+   "title": "Venom",
+   "detail": "LIV Sandton - Hennessy Superstar Saturdays, Sounds by Venom",
+   "sections": [
+    "DJ screens"
+   ],
+   "onSite": true,
+   "file": "dj-venom-superstar-dec26.mp4",
+   "poster": "bts/dj-venom-superstar-dec26.jpg",
+   "preview": "bts/dj-venom-superstar-dec26-loop.mp4",
+   "local": true,
+   "streamId": ""
+  },
+  "op-celavi-laconic-dec24": {
+   "project": "CE\u00b7LA\u00b7VI",
+   "title": "Laconic Thursdays",
+   "detail": "Welcome screen opener - CE\u00b7LA\u00b7VI Sandton, Thursday 24 December",
+   "sections": [
+    "Openers"
+   ],
+   "onSite": true,
+   "file": "op-celavi-laconic-dec24.mp4",
+   "poster": "bts/op-celavi-laconic-dec24.jpg",
+   "preview": "bts/op-celavi-laconic-dec24-loop.mp4",
+   "local": true,
+   "streamId": ""
+  },
+  "op-mber-secretsociety-dec24": {
+   "project": "M-BER by LIV",
+   "title": "Secret Society",
+   "detail": "Welcome screen opener - M-BER by LIV, Thursday 24 December",
+   "sections": [
+    "Openers"
+   ],
+   "onSite": true,
+   "file": "op-mber-secretsociety-dec24.mp4",
+   "poster": "bts/op-mber-secretsociety-dec24.jpg",
+   "preview": "bts/op-mber-secretsociety-dec24-loop.mp4",
+   "local": true,
+   "streamId": ""
+  },
+  "op-highsociety-dec24": {
+   "project": "LIV Sandton",
+   "title": "High Society",
+   "detail": "DJ screen opener - LIV Sandton, Thursday 24 December",
+   "sections": [
+    "Openers"
+   ],
+   "onSite": true,
+   "file": "op-highsociety-dec24.mp4",
+   "poster": "bts/op-highsociety-dec24.jpg",
+   "preview": "bts/op-highsociety-dec24-loop.mp4",
+   "local": true,
+   "streamId": ""
+  },
+  "op-superstar-dec26": {
+   "project": "LIV Sandton",
+   "title": "Hennessy Superstar Saturdays",
+   "detail": "DJ screen opener - LIV Sandton, Saturday 26 December",
+   "sections": [
+    "Openers"
+   ],
+   "onSite": true,
+   "file": "op-superstar-dec26.mp4",
+   "poster": "bts/op-superstar-dec26.jpg",
+   "preview": "bts/op-superstar-dec26-loop.mp4",
+   "local": true,
+   "streamId": ""
   }
  }
 }

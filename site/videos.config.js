@@ -1112,6 +1112,46 @@ window.MG_VIDEO_CONFIG = {
    "file": "dj-ezra-fr3qncy-dec25.mp4",
    "streamId": "",
    "local": true
+  },
+  "vdj-celavi-ayandamvp-dec24": {
+   "file": "vdj-celavi-ayandamvp-dec24.mp4",
+   "streamId": "",
+   "local": true
+  },
+  "vdj-amber-mscosmo-dec24": {
+   "file": "vdj-amber-mscosmo-dec24.mp4",
+   "streamId": "",
+   "local": true
+  },
+  "dj-stopper-highsociety-dec24": {
+   "file": "dj-stopper-highsociety-dec24.mp4",
+   "streamId": "",
+   "local": true
+  },
+  "dj-venom-superstar-dec26": {
+   "file": "dj-venom-superstar-dec26.mp4",
+   "streamId": "",
+   "local": true
+  },
+  "op-celavi-laconic-dec24": {
+   "file": "op-celavi-laconic-dec24.mp4",
+   "streamId": "",
+   "local": true
+  },
+  "op-mber-secretsociety-dec24": {
+   "file": "op-mber-secretsociety-dec24.mp4",
+   "streamId": "",
+   "local": true
+  },
+  "op-highsociety-dec24": {
+   "file": "op-highsociety-dec24.mp4",
+   "streamId": "",
+   "local": true
+  },
+  "op-superstar-dec26": {
+   "file": "op-superstar-dec26.mp4",
+   "streamId": "",
+   "local": true
   }
  }
 };
