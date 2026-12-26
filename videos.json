@@ -3289,6 +3289,48 @@
    "preview": "bts/tr-mihlali-made-loop.mp4",
    "local": true,
    "streamId": ""
+  },
+  "snip-mobongz-cheat": {
+   "project": "Mo & Bongz",
+   "title": "Mo & Bongz",
+   "detail": "Podcast and Chill \u00b7 Women cheat better",
+   "sections": [
+    "Podcast snippets"
+   ],
+   "onSite": true,
+   "file": "snip-mobongz-cheat.mp4",
+   "poster": "bts/snip-mobongz-cheat.jpg",
+   "preview": "bts/snip-mobongz-cheat-loop.mp4",
+   "local": true,
+   "streamId": ""
+  },
+  "snip-mobongz-husband": {
+   "project": "Mo & Bongz",
+   "title": "Mo & Bongz",
+   "detail": "Podcast and Chill \u00b7 Marriage as a ticket out",
+   "sections": [
+    "Podcast snippets"
+   ],
+   "onSite": true,
+   "file": "snip-mobongz-husband.mp4",
+   "poster": "bts/snip-mobongz-husband.jpg",
+   "preview": "bts/snip-mobongz-husband-loop.mp4",
+   "local": true,
+   "streamId": ""
+  },
+  "snip-mobongz-fees": {
+   "project": "Mo & Bongz",
+   "title": "Mo & Bongz",
+   "detail": "Podcast and Chill \u00b7 School fees, not yours",
+   "sections": [
+    "Podcast snippets"
+   ],
+   "onSite": true,
+   "file": "snip-mobongz-fees.mp4",
+   "poster": "bts/snip-mobongz-fees.jpg",
+   "preview": "bts/snip-mobongz-fees-loop.mp4",
+   "local": true,
+   "streamId": ""
   }
  }
 }

@@ -1177,6 +1177,21 @@ window.MG_VIDEO_CONFIG = {
    "file": "tr-mihlali-made.mp4",
    "streamId": "",
    "local": true
+  },
+  "snip-mobongz-cheat": {
+   "file": "snip-mobongz-cheat.mp4",
+   "streamId": "",
+   "local": true
+  },
+  "snip-mobongz-husband": {
+   "file": "snip-mobongz-husband.mp4",
+   "streamId": "",
+   "local": true
+  },
+  "snip-mobongz-fees": {
+   "file": "snip-mobongz-fees.mp4",
+   "streamId": "",
+   "local": true
   }
  }
 };
