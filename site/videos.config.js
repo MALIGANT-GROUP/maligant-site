@@ -1152,6 +1152,46 @@ window.MG_VIDEO_CONFIG = {
    "file": "op-superstar-dec26.mp4",
    "streamId": "",
    "local": true
+  },
+  "snip-slik-disgrace": {
+   "file": "snip-slik-disgrace.mp4",
+   "streamId": "",
+   "local": true
+  },
+  "snip-lennmo-wife": {
+   "file": "snip-lennmo-wife.mp4",
+   "streamId": "",
+   "local": true
+  },
+  "snip-slik-kelvin": {
+   "file": "snip-slik-kelvin.mp4",
+   "streamId": "",
+   "local": true
+  },
+  "snip-lennmo-mansworld": {
+   "file": "snip-lennmo-mansworld.mp4",
+   "streamId": "",
+   "local": true
+  },
+  "snip-slik-personal": {
+   "file": "snip-slik-personal.mp4",
+   "streamId": "",
+   "local": true
+  },
+  "snip-lennmo-husband": {
+   "file": "snip-lennmo-husband.mp4",
+   "streamId": "",
+   "local": true
+  },
+  "snip-slik-hostdj": {
+   "file": "snip-slik-hostdj.mp4",
+   "streamId": "",
+   "local": true
+  },
+  "tr-mihlali-made": {
+   "file": "tr-mihlali-made.mp4",
+   "streamId": "",
+   "local": true
   }
  }
 };

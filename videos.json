@@ -3219,6 +3219,118 @@
    "preview": "bts/op-superstar-dec26-loop.mp4",
    "local": true,
    "streamId": ""
+  },
+  "snip-slik-disgrace": {
+   "project": "Slik Talk x DJ Speedsta",
+   "title": "Slik Talk x DJ Speedsta",
+   "detail": "Podcast and Chill \u00b7 You're a disgrace",
+   "sections": [
+    "Podcast snippets"
+   ],
+   "onSite": true,
+   "file": "snip-slik-disgrace.mp4",
+   "poster": "bts/snip-slik-disgrace.jpg",
+   "preview": "bts/snip-slik-disgrace-loop.mp4",
+   "local": true,
+   "streamId": ""
+  },
+  "snip-lennmo-wife": {
+   "project": "Lenn & Mo",
+   "title": "Lenn & Mo",
+   "detail": "Podcast and Chill \u00b7 His wife approached me",
+   "sections": [
+    "Podcast snippets"
+   ],
+   "onSite": true,
+   "file": "snip-lennmo-wife.mp4",
+   "poster": "bts/snip-lennmo-wife.jpg",
+   "preview": "bts/snip-lennmo-wife-loop.mp4",
+   "local": true,
+   "streamId": ""
+  },
+  "snip-slik-kelvin": {
+   "project": "Slik Talk x DJ Speedsta",
+   "title": "Slik Talk x DJ Speedsta",
+   "detail": "Podcast and Chill \u00b7 Kelvin Momo walked on stage",
+   "sections": [
+    "Podcast snippets"
+   ],
+   "onSite": true,
+   "file": "snip-slik-kelvin.mp4",
+   "poster": "bts/snip-slik-kelvin.jpg",
+   "preview": "bts/snip-slik-kelvin-loop.mp4",
+   "local": true,
+   "streamId": ""
+  },
+  "snip-lennmo-mansworld": {
+   "project": "Lenn & Mo",
+   "title": "Lenn & Mo",
+   "detail": "Podcast and Chill \u00b7 Is it still a man's world?",
+   "sections": [
+    "Podcast snippets"
+   ],
+   "onSite": true,
+   "file": "snip-lennmo-mansworld.mp4",
+   "poster": "bts/snip-lennmo-mansworld.jpg",
+   "preview": "bts/snip-lennmo-mansworld-loop.mp4",
+   "local": true,
+   "streamId": ""
+  },
+  "snip-slik-personal": {
+   "project": "Slik Talk x DJ Speedsta",
+   "title": "Slik Talk x DJ Speedsta",
+   "detail": "Podcast and Chill \u00b7 This got personal",
+   "sections": [
+    "Podcast snippets"
+   ],
+   "onSite": true,
+   "file": "snip-slik-personal.mp4",
+   "poster": "bts/snip-slik-personal.jpg",
+   "preview": "bts/snip-slik-personal-loop.mp4",
+   "local": true,
+   "streamId": ""
+  },
+  "snip-lennmo-husband": {
+   "project": "Lenn & Mo",
+   "title": "Lenn & Mo",
+   "detail": "Podcast and Chill \u00b7 Your husband is cheating",
+   "sections": [
+    "Podcast snippets"
+   ],
+   "onSite": true,
+   "file": "snip-lennmo-husband.mp4",
+   "poster": "bts/snip-lennmo-husband.jpg",
+   "preview": "bts/snip-lennmo-husband-loop.mp4",
+   "local": true,
+   "streamId": ""
+  },
+  "snip-slik-hostdj": {
+   "project": "Slik Talk x DJ Speedsta",
+   "title": "Slik Talk x DJ Speedsta",
+   "detail": "Podcast and Chill \u00b7 Host or DJ?",
+   "sections": [
+    "Podcast snippets"
+   ],
+   "onSite": true,
+   "file": "snip-slik-hostdj.mp4",
+   "poster": "bts/snip-slik-hostdj.jpg",
+   "preview": "bts/snip-slik-hostdj-loop.mp4",
+   "local": true,
+   "streamId": ""
+  },
+  "tr-mihlali-made": {
+   "project": "Mihlali Made",
+   "title": "Mihlali Made",
+   "detail": "Episode 1 trailer",
+   "sections": [
+    "Reality vlogs"
+   ],
+   "onSite": true,
+   "file": "tr-mihlali-made.mp4",
+   "poster": "bts/tr-mihlali-made.jpg",
+   "preview": "bts/tr-mihlali-made-loop.mp4",
+   "local": true,
+   "streamId": ""
   }
  }
 }
