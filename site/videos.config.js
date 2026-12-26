@@ -1158,28 +1158,13 @@ window.MG_VIDEO_CONFIG = {
    "streamId": "",
    "local": true
   },
-  "snip-lennmo-wife": {
-   "file": "snip-lennmo-wife.mp4",
-   "streamId": "",
-   "local": true
-  },
   "snip-slik-kelvin": {
    "file": "snip-slik-kelvin.mp4",
    "streamId": "",
    "local": true
   },
-  "snip-lennmo-mansworld": {
-   "file": "snip-lennmo-mansworld.mp4",
-   "streamId": "",
-   "local": true
-  },
   "snip-slik-personal": {
    "file": "snip-slik-personal.mp4",
-   "streamId": "",
-   "local": true
-  },
-  "snip-lennmo-husband": {
-   "file": "snip-lennmo-husband.mp4",
    "streamId": "",
    "local": true
   },

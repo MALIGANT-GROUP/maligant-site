@@ -3234,20 +3234,6 @@
    "local": true,
    "streamId": ""
   },
-  "snip-lennmo-wife": {
-   "project": "Lenn & Mo",
-   "title": "Lenn & Mo",
-   "detail": "Podcast and Chill \u00b7 His wife approached me",
-   "sections": [
-    "Podcast snippets"
-   ],
-   "onSite": true,
-   "file": "snip-lennmo-wife.mp4",
-   "poster": "bts/snip-lennmo-wife.jpg",
-   "preview": "bts/snip-lennmo-wife-loop.mp4",
-   "local": true,
-   "streamId": ""
-  },
   "snip-slik-kelvin": {
    "project": "Slik Talk x DJ Speedsta",
    "title": "Slik Talk x DJ Speedsta",
@@ -3262,20 +3248,6 @@
    "local": true,
    "streamId": ""
   },
-  "snip-lennmo-mansworld": {
-   "project": "Lenn & Mo",
-   "title": "Lenn & Mo",
-   "detail": "Podcast and Chill \u00b7 Is it still a man's world?",
-   "sections": [
-    "Podcast snippets"
-   ],
-   "onSite": true,
-   "file": "snip-lennmo-mansworld.mp4",
-   "poster": "bts/snip-lennmo-mansworld.jpg",
-   "preview": "bts/snip-lennmo-mansworld-loop.mp4",
-   "local": true,
-   "streamId": ""
-  },
   "snip-slik-personal": {
    "project": "Slik Talk x DJ Speedsta",
    "title": "Slik Talk x DJ Speedsta",
@@ -3287,20 +3259,6 @@
    "file": "snip-slik-personal.mp4",
    "poster": "bts/snip-slik-personal.jpg",
    "preview": "bts/snip-slik-personal-loop.mp4",
-   "local": true,
-   "streamId": ""
-  },
-  "snip-lennmo-husband": {
-   "project": "Lenn & Mo",
-   "title": "Lenn & Mo",
-   "detail": "Podcast and Chill \u00b7 Your husband is cheating",
-   "sections": [
-    "Podcast snippets"
-   ],
-   "onSite": true,
-   "file": "snip-lennmo-husband.mp4",
-   "poster": "bts/snip-lennmo-husband.jpg",
-   "preview": "bts/snip-lennmo-husband-loop.mp4",
    "local": true,
    "streamId": ""
   },
