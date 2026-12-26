@@ -1155,43 +1155,43 @@ window.MG_VIDEO_CONFIG = {
   },
   "snip-slik-disgrace": {
    "file": "snip-slik-disgrace.mp4",
-   "streamId": "",
-   "local": true
+   "streamId": "f7cee6bd6dac30857f23f865ae602af0",
+   "local": false
   },
   "snip-slik-kelvin": {
    "file": "snip-slik-kelvin.mp4",
-   "streamId": "",
-   "local": true
+   "streamId": "722fcd257af876d67453aaf13aa1806b",
+   "local": false
   },
   "snip-slik-personal": {
    "file": "snip-slik-personal.mp4",
-   "streamId": "",
-   "local": true
+   "streamId": "efcfcc2c125a393a25c2044f0acb04e0",
+   "local": false
   },
   "snip-slik-hostdj": {
    "file": "snip-slik-hostdj.mp4",
-   "streamId": "",
-   "local": true
+   "streamId": "9b173ab5e77d7855247cabc4793c46ca",
+   "local": false
   },
   "tr-mihlali-made": {
    "file": "tr-mihlali-made.mp4",
-   "streamId": "",
-   "local": true
+   "streamId": "daa50228a757a0154affad427349f0ec",
+   "local": false
   },
   "snip-mobongz-cheat": {
    "file": "snip-mobongz-cheat.mp4",
-   "streamId": "",
-   "local": true
+   "streamId": "8e1f4bcb77400881a265a366d1da741c",
+   "local": false
   },
   "snip-mobongz-husband": {
    "file": "snip-mobongz-husband.mp4",
-   "streamId": "",
-   "local": true
+   "streamId": "a653654e902f8dfae2e8eddaed8ba220",
+   "local": false
   },
   "snip-mobongz-fees": {
    "file": "snip-mobongz-fees.mp4",
-   "streamId": "",
-   "local": true
+   "streamId": "22f5ad63adbfa8f877620fb872d44e5b",
+   "local": false
   }
  }
 };
