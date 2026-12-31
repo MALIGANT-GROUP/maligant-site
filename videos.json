@@ -3331,6 +3331,328 @@
    "preview": "bts/snip-mobongz-fees-loop.mp4",
    "local": false,
    "streamId": "22f5ad63adbfa8f877620fb872d44e5b"
+  },
+  "snip-bukhosi-head": {
+   "project": "Bukhosi Khoza",
+   "title": "Bukhosi Khoza",
+   "detail": "Podcast and Chill \u00b7 Which head?",
+   "sections": [
+    "Podcast snippets"
+   ],
+   "onSite": true,
+   "file": "snip-bukhosi-head.mp4",
+   "poster": "bts/snip-bukhosi-head.jpg",
+   "preview": "bts/snip-bukhosi-head-loop.mp4",
+   "local": true,
+   "streamId": ""
+  },
+  "snip-inno-politicians": {
+   "project": "Inno Morolong",
+   "title": "Inno Morolong",
+   "detail": "Podcast and Chill \u00b7 Protected by politicians",
+   "sections": [
+    "Podcast snippets"
+   ],
+   "onSite": true,
+   "file": "snip-inno-politicians.mp4",
+   "poster": "bts/snip-inno-politicians.jpg",
+   "preview": "bts/snip-inno-politicians-loop.mp4",
+   "local": true,
+   "streamId": ""
+  },
+  "snip-bukhosi-250k": {
+   "project": "Bukhosi Khoza",
+   "title": "Bukhosi Khoza",
+   "detail": "Podcast and Chill \u00b7 The R250K offer",
+   "sections": [
+    "Podcast snippets"
+   ],
+   "onSite": true,
+   "file": "snip-bukhosi-250k.mp4",
+   "poster": "bts/snip-bukhosi-250k.jpg",
+   "preview": "bts/snip-bukhosi-250k-loop.mp4",
+   "local": true,
+   "streamId": ""
+  },
+  "snip-inno-lockedup": {
+   "project": "Inno Morolong",
+   "title": "Inno Morolong",
+   "detail": "Podcast and Chill \u00b7 Locked up with hardcore criminals",
+   "sections": [
+    "Podcast snippets"
+   ],
+   "onSite": true,
+   "file": "snip-inno-lockedup.mp4",
+   "poster": "bts/snip-inno-lockedup.jpg",
+   "preview": "bts/snip-inno-lockedup-loop.mp4",
+   "local": true,
+   "streamId": ""
+  },
+  "snip-bukhosi-hot": {
+   "project": "Bukhosi Khoza",
+   "title": "Bukhosi Khoza",
+   "detail": "Podcast and Chill \u00b7 How hot is he?",
+   "sections": [
+    "Podcast snippets"
+   ],
+   "onSite": true,
+   "file": "snip-bukhosi-hot.mp4",
+   "poster": "bts/snip-bukhosi-hot.jpg",
+   "preview": "bts/snip-bukhosi-hot-loop.mp4",
+   "local": true,
+   "streamId": ""
+  },
+  "snip-inno-indrive": {
+   "project": "Inno Morolong",
+   "title": "Inno Morolong",
+   "detail": "Podcast and Chill \u00b7 The inDrive night",
+   "sections": [
+    "Podcast snippets"
+   ],
+   "onSite": true,
+   "file": "snip-inno-indrive.mp4",
+   "poster": "bts/snip-inno-indrive.jpg",
+   "preview": "bts/snip-inno-indrive-loop.mp4",
+   "local": true,
+   "streamId": ""
+  },
+  "snip-bukhosi-drowning": {
+   "project": "Bukhosi Khoza",
+   "title": "Bukhosi Khoza",
+   "detail": "Podcast and Chill \u00b7 I love drowning",
+   "sections": [
+    "Podcast snippets"
+   ],
+   "onSite": true,
+   "file": "snip-bukhosi-drowning.mp4",
+   "poster": "bts/snip-bukhosi-drowning.jpg",
+   "preview": "bts/snip-bukhosi-drowning-loop.mp4",
+   "local": true,
+   "streamId": ""
+  },
+  "snip-inno-nothing": {
+   "project": "Inno Morolong",
+   "title": "Inno Morolong",
+   "detail": "Podcast and Chill \u00b7 No man owes you nothing",
+   "sections": [
+    "Podcast snippets"
+   ],
+   "onSite": true,
+   "file": "snip-inno-nothing.mp4",
+   "poster": "bts/snip-inno-nothing.jpg",
+   "preview": "bts/snip-inno-nothing-loop.mp4",
+   "local": true,
+   "streamId": ""
+  },
+  "op-liv-nye-dec31": {
+   "project": "LIV Sandton",
+   "title": "New Year's Eve",
+   "detail": "DJ screen opener - LIV Sandton, Thursday 31 December",
+   "sections": [
+    "Openers"
+   ],
+   "onSite": true,
+   "file": "op-liv-nye-dec31.mp4",
+   "poster": "bts/op-liv-nye-dec31.jpg",
+   "preview": "bts/op-liv-nye-dec31-loop.mp4",
+   "local": true,
+   "streamId": ""
+  },
+  "op-mber-nye-dec31": {
+   "project": "M-BER by LIV",
+   "title": "New Year's Eve Celebration",
+   "detail": "Welcome screen opener - M-BER by LIV, Thursday 31 December",
+   "sections": [
+    "Openers"
+   ],
+   "onSite": true,
+   "file": "op-mber-nye-dec31.mp4",
+   "poster": "bts/op-mber-nye-dec31.jpg",
+   "preview": "bts/op-mber-nye-dec31-loop.mp4",
+   "local": true,
+   "streamId": ""
+  },
+  "op-celavi-nye-dec31": {
+   "project": "CE\u00b7LA\u00b7VI",
+   "title": "Clock Out NYE",
+   "detail": "Welcome screen opener - LIV Sandton x CE\u00b7LA\u00b7VI, Thursday 31 December",
+   "sections": [
+    "Openers"
+   ],
+   "onSite": true,
+   "file": "op-celavi-nye-dec31.mp4",
+   "poster": "bts/op-celavi-nye-dec31.jpg",
+   "preview": "bts/op-celavi-nye-dec31-loop.mp4",
+   "local": true,
+   "streamId": ""
+  },
+  "op-saga-dec27": {
+   "project": "LIV Sandton",
+   "title": "Sunday Saga",
+   "detail": "DJ screen opener - LIV Sandton, Sunday 27 December",
+   "sections": [
+    "Openers"
+   ],
+   "onSite": true,
+   "file": "op-saga-dec27.mp4",
+   "poster": "bts/op-saga-dec27.jpg",
+   "preview": "bts/op-saga-dec27-loop.mp4",
+   "local": true,
+   "streamId": ""
+  },
+  "op-sept-sunday-dec27": {
+   "project": "CE\u00b7LA\u00b7VI",
+   "title": "Sept Sunday",
+   "detail": "Welcome screen opener - CE\u00b7LA\u00b7VI Sandton, Sunday 27 December",
+   "sections": [
+    "Openers"
+   ],
+   "onSite": true,
+   "file": "op-sept-sunday-dec27.mp4",
+   "poster": "bts/op-sept-sunday-dec27.jpg",
+   "preview": "bts/op-sept-sunday-dec27-loop.mp4",
+   "local": true,
+   "streamId": ""
+  },
+  "op-celavi-sat-dec26": {
+   "project": "CE\u00b7LA\u00b7VI",
+   "title": "CE\u00b7LA\u00b7VI Saturdays",
+   "detail": "Welcome screen opener - CE\u00b7LA\u00b7VI Sandton, Saturday 26 December",
+   "sections": [
+    "Openers"
+   ],
+   "onSite": true,
+   "file": "op-celavi-sat-dec26.mp4",
+   "poster": "bts/op-celavi-sat-dec26.jpg",
+   "preview": "bts/op-celavi-sat-dec26-loop.mp4",
+   "local": true,
+   "streamId": ""
+  },
+  "op-rhythm-glow-dec26": {
+   "project": "M-BER by LIV",
+   "title": "Rhythm & Glow",
+   "detail": "Welcome screen opener - M-BER by LIV, Saturday 26 December",
+   "sections": [
+    "Openers"
+   ],
+   "onSite": true,
+   "file": "op-rhythm-glow-dec26.mp4",
+   "poster": "bts/op-rhythm-glow-dec26.jpg",
+   "preview": "bts/op-rhythm-glow-dec26-loop.mp4",
+   "local": true,
+   "streamId": ""
+  },
+  "dj-mscosmo-nye-dec31": {
+   "project": "LIV Sandton",
+   "title": "Ms Cosmo",
+   "detail": "LIV Sandton \u00b7 New Year's Eve Celebration, Sounds by Ms Cosmo \u00b7 31 December",
+   "sections": [
+    "DJ screens"
+   ],
+   "onSite": true,
+   "file": "dj-mscosmo-nye-dec31.mp4",
+   "poster": "bts/dj-mscosmo-nye-dec31.jpg",
+   "preview": "bts/dj-mscosmo-nye-dec31-loop.mp4",
+   "local": true,
+   "streamId": ""
+  },
+  "dj-shakesles-saga-dec27": {
+   "project": "LIV Sandton",
+   "title": "Shakes & Les",
+   "detail": "LIV Sandton \u00b7 Sunday Saga, Sounds by Shakes & Les \u00b7 27 December",
+   "sections": [
+    "DJ screens"
+   ],
+   "onSite": true,
+   "file": "dj-shakesles-saga-dec27.mp4",
+   "poster": "bts/dj-shakesles-saga-dec27.jpg",
+   "preview": "bts/dj-shakesles-saga-dec27-loop.mp4",
+   "local": true,
+   "streamId": ""
+  },
+  "vdj-amber-skywalker-dec31": {
+   "project": "M-BER by LIV",
+   "title": "Skywalker",
+   "detail": "Vertical DJ screen - M-BER by LIV \u00b7 New Year's Eve Celebration, 31 December \u00b7 Sounds by Skywalker",
+   "sections": [
+    "Vertical DJ screens"
+   ],
+   "onSite": true,
+   "file": "vdj-amber-skywalker-dec31.mp4",
+   "poster": "bts/vdj-amber-skywalker-dec31.jpg",
+   "preview": "bts/vdj-amber-skywalker-dec31-loop.mp4",
+   "local": true,
+   "streamId": ""
+  },
+  "vdj-celavi-milkshake-dec31": {
+   "project": "CE\u00b7LA\u00b7VI",
+   "title": "Milkshake",
+   "detail": "Vertical DJ screen - CE\u00b7LA\u00b7VI Sandton \u00b7 Clock Out NYE, 31 December \u00b7 Sounds by Milkshake",
+   "sections": [
+    "Vertical DJ screens"
+   ],
+   "onSite": true,
+   "file": "vdj-celavi-milkshake-dec31.mp4",
+   "poster": "bts/vdj-celavi-milkshake-dec31.jpg",
+   "preview": "bts/vdj-celavi-milkshake-dec31-loop.mp4",
+   "local": true,
+   "streamId": ""
+  },
+  "vdj-amber-shejayglam-dec27": {
+   "project": "M-BER by LIV",
+   "title": "Shejay Glam",
+   "detail": "Vertical DJ screen - M-BER by LIV \u00b7 Seventh, Sunday 27 December \u00b7 Sounds by Shejay Glam",
+   "sections": [
+    "Vertical DJ screens"
+   ],
+   "onSite": true,
+   "file": "vdj-amber-shejayglam-dec27.mp4",
+   "poster": "bts/vdj-amber-shejayglam-dec27.jpg",
+   "preview": "bts/vdj-amber-shejayglam-dec27-loop.mp4",
+   "local": true,
+   "streamId": ""
+  },
+  "vdj-celavi-macbreezy-dec27": {
+   "project": "CE\u00b7LA\u00b7VI",
+   "title": "MacBreezy",
+   "detail": "Vertical DJ screen - CE\u00b7LA\u00b7VI Sandton \u00b7 Sept Sunday, 27 December \u00b7 Sounds by MacBreezy",
+   "sections": [
+    "Vertical DJ screens"
+   ],
+   "onSite": true,
+   "file": "vdj-celavi-macbreezy-dec27.mp4",
+   "poster": "bts/vdj-celavi-macbreezy-dec27.jpg",
+   "preview": "bts/vdj-celavi-macbreezy-dec27-loop.mp4",
+   "local": true,
+   "streamId": ""
+  },
+  "vdj-amber-kris-dec26": {
+   "project": "M-BER by LIV",
+   "title": "Kris",
+   "detail": "Vertical DJ screen - M-BER by LIV \u00b7 Rhythm & Glow, Saturday 26 December \u00b7 Sounds by Kris",
+   "sections": [
+    "Vertical DJ screens"
+   ],
+   "onSite": true,
+   "file": "vdj-amber-kris-dec26.mp4",
+   "poster": "bts/vdj-amber-kris-dec26.jpg",
+   "preview": "bts/vdj-amber-kris-dec26-loop.mp4",
+   "local": true,
+   "streamId": ""
+  },
+  "vdj-celavi-treybanks-dec26": {
+   "project": "CE\u00b7LA\u00b7VI",
+   "title": "Trey Banks",
+   "detail": "Vertical DJ screen - CE\u00b7LA\u00b7VI Sandton \u00b7 Saturday 26 December \u00b7 Sounds by Trey Banks",
+   "sections": [
+    "Vertical DJ screens"
+   ],
+   "onSite": true,
+   "file": "vdj-celavi-treybanks-dec26.mp4",
+   "poster": "bts/vdj-celavi-treybanks-dec26.jpg",
+   "preview": "bts/vdj-celavi-treybanks-dec26-loop.mp4",
+   "local": true,
+   "streamId": ""
   }
  }
 }

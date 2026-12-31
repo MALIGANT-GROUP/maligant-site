@@ -1192,6 +1192,121 @@ window.MG_VIDEO_CONFIG = {
    "file": "snip-mobongz-fees.mp4",
    "streamId": "22f5ad63adbfa8f877620fb872d44e5b",
    "local": false
+  },
+  "snip-bukhosi-head": {
+   "file": "snip-bukhosi-head.mp4",
+   "streamId": "",
+   "local": true
+  },
+  "snip-inno-politicians": {
+   "file": "snip-inno-politicians.mp4",
+   "streamId": "",
+   "local": true
+  },
+  "snip-bukhosi-250k": {
+   "file": "snip-bukhosi-250k.mp4",
+   "streamId": "",
+   "local": true
+  },
+  "snip-inno-lockedup": {
+   "file": "snip-inno-lockedup.mp4",
+   "streamId": "",
+   "local": true
+  },
+  "snip-bukhosi-hot": {
+   "file": "snip-bukhosi-hot.mp4",
+   "streamId": "",
+   "local": true
+  },
+  "snip-inno-indrive": {
+   "file": "snip-inno-indrive.mp4",
+   "streamId": "",
+   "local": true
+  },
+  "snip-bukhosi-drowning": {
+   "file": "snip-bukhosi-drowning.mp4",
+   "streamId": "",
+   "local": true
+  },
+  "snip-inno-nothing": {
+   "file": "snip-inno-nothing.mp4",
+   "streamId": "",
+   "local": true
+  },
+  "op-liv-nye-dec31": {
+   "file": "op-liv-nye-dec31.mp4",
+   "streamId": "",
+   "local": true
+  },
+  "op-mber-nye-dec31": {
+   "file": "op-mber-nye-dec31.mp4",
+   "streamId": "",
+   "local": true
+  },
+  "op-celavi-nye-dec31": {
+   "file": "op-celavi-nye-dec31.mp4",
+   "streamId": "",
+   "local": true
+  },
+  "op-saga-dec27": {
+   "file": "op-saga-dec27.mp4",
+   "streamId": "",
+   "local": true
+  },
+  "op-sept-sunday-dec27": {
+   "file": "op-sept-sunday-dec27.mp4",
+   "streamId": "",
+   "local": true
+  },
+  "op-celavi-sat-dec26": {
+   "file": "op-celavi-sat-dec26.mp4",
+   "streamId": "",
+   "local": true
+  },
+  "op-rhythm-glow-dec26": {
+   "file": "op-rhythm-glow-dec26.mp4",
+   "streamId": "",
+   "local": true
+  },
+  "dj-mscosmo-nye-dec31": {
+   "file": "dj-mscosmo-nye-dec31.mp4",
+   "streamId": "",
+   "local": true
+  },
+  "dj-shakesles-saga-dec27": {
+   "file": "dj-shakesles-saga-dec27.mp4",
+   "streamId": "",
+   "local": true
+  },
+  "vdj-amber-skywalker-dec31": {
+   "file": "vdj-amber-skywalker-dec31.mp4",
+   "streamId": "",
+   "local": true
+  },
+  "vdj-celavi-milkshake-dec31": {
+   "file": "vdj-celavi-milkshake-dec31.mp4",
+   "streamId": "",
+   "local": true
+  },
+  "vdj-amber-shejayglam-dec27": {
+   "file": "vdj-amber-shejayglam-dec27.mp4",
+   "streamId": "",
+   "local": true
+  },
+  "vdj-celavi-macbreezy-dec27": {
+   "file": "vdj-celavi-macbreezy-dec27.mp4",
+   "streamId": "",
+   "local": true
+  },
+  "vdj-amber-kris-dec26": {
+   "file": "vdj-amber-kris-dec26.mp4",
+   "streamId": "",
+   "local": true
+  },
+  "vdj-celavi-treybanks-dec26": {
+   "file": "vdj-celavi-treybanks-dec26.mp4",
+   "streamId": "",
+   "local": true
   }
  }
 };
